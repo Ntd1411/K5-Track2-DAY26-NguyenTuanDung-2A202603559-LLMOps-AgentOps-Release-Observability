@@ -32,7 +32,11 @@ class StickyRouter:
           lưu lại kết quả.
         """
         # TODO B1
-        raise NotImplementedError("TODO B1: assign")
+        if session_id in self.assignments:
+            return self.assignments[session_id]
+        cohort = "canary" if (not self.aborted and self.bucket(session_id) < self.canary_percent) else "stable"
+        self.assignments[session_id] = cohort
+        return cohort
 
     def end_session(self, session_id: str) -> None:
         """Ticket đóng: giải phóng assignment."""
@@ -45,4 +49,6 @@ class StickyRouter:
         và trả về danh sách session_id đang ở "canary" (sắp xếp tăng dần) để drain có kiểm soát.
         """
         # TODO B1
-        raise NotImplementedError("TODO B1: abort")
+        self.aborted = True
+        self.canary_percent = 0
+        return sorted(sid for sid, c in self.assignments.items() if c == "canary")

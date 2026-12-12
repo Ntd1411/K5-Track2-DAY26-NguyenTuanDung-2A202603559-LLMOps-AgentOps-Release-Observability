@@ -1,0 +1,21 @@
+$ .venv/bin/python src/part1_adk_tracing.py
+Langfuse client is authenticated and ready!
+
+=== Part 1: Google ADK + Langfuse ===
+
+--- Example 1: Hello world agent with a tool call ---
+Hello Langfuse 👋
+
+Hello! How can I help you today?
+
+--- Example 2: Named and filterable traces ---
+Hello Langfuse 👋! How can I help you today?
+
+--- Example 3: Multi-agent pipeline with Workflow ---
+[researcher] * Langfuse is an open-source LLM engineering platform designed to help developers debug, analyze, and iterate on generative AI applications.
+* It provides comprehensive tools for tracking token usage, monitoring latency, evaluating model outputs, and managing prompt versions in production.
+[writer] Langfuse is a friendly, open-source LLM engineering platform that helps developers effortlessly debug, evaluate, and optimize their generative AI apps with robust tools for tracking tokens, latency, and prompts in production.
+
+--- Example 4: Score traces with user feedback ---
+Hello Langfuse 👋! How can I help you today?
+Scored trace_id: a9ca2bfa4aa95a0f101997ef2109207e
