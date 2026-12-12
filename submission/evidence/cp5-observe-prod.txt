@@ -1,0 +1,5 @@
+$ .venv/bin/python src/run.py eval --label production --out submission/reports/eval-v3-hotfix-prod-observe.json
+v3-hotfix.yaml [sha256:818a2cf2ed1afbe0] dataset ds-362b073dcb
+  n=20 (chấm 20, coverage 100.0%) | score 0.0% [cat 0.0%, pri 0.0%, esc 0.0%] | json_valid 0.0% | tool_err 0.0% | p95 978 ms | cost/item $0.000069
+  report: submission/reports/eval-v3-hotfix-prod-observe.json
+EXIT_CODE=0

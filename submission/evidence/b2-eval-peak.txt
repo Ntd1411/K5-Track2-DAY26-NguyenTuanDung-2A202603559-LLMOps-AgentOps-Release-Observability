@@ -1,0 +1,5 @@
+$ .venv/bin/python src/run.py eval --label production --dataset peak --out submission/reports/eval-v2-peak.json
+v2.yaml [sha256:61c2aa38de37a1e8] dataset ds-68600d0bd9
+  n=20 (chấm 20, coverage 100.0%) | score 83.3% [cat 75.0%, pri 90.0%, esc 85.0%] | json_valid 95.0% | tool_err 0.0% | p95 1110 ms | cost/item $0.000082
+  report: submission/reports/eval-v2-peak.json
+EXIT_CODE=0

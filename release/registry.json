@@ -18,6 +18,15 @@
       "commit_message": "v2 add explicit priority (P1/P2/P3), escalate rules, and JSON example to fix priority_acc weakness",
       "created_at": "2026-12-12T15:01:53+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:818a2cf2ed1afbe0",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Giảm chi phí output token theo yêu cầu tài chính",
+      "created_at": "2026-12-12T15:03:12+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T15:02:07+00:00",
       "reason": "gate PASS (rel-58bba29456)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T15:03:18+00:00",
+      "reason": "override emergency-promotion-v1: Sales yeu cau phat hanh khan trong dem de giam chi phi output token (INC-2601)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T15:03:29+00:00",
+      "reason": "rollback: Hotfix max_tokens=40 cat output JSON gay giam manh json_valid_rate va score tren production (INC-2601)"
     }
   ]
 }

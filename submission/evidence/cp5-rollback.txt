@@ -1,0 +1,4 @@
+$ .venv/bin/python src/run.py rollback --to-version 2 --reason "Hotfix max_tokens=40 cat output JSON gay giam manh json_valid_rate va score tren production" --ticket INC-2601
+Đã rollback: production -> v2 (release rel-44459c6dc8)
+EXIT_CODE=0
+ELAPSED_SECONDS=1.305
